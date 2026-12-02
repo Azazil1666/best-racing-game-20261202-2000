@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SLIPSTREAM GP</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2f7a35; }
+  #game {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    object-fit: contain;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="SLIPSTREAM GP: a top-down five-car circuit race. Drive with the arrow keys or WASD, space to handbrake, R to restart."></canvas>
+<p id="status" role="status" aria-live="polite">SLIPSTREAM GP — three laps of the Harbour Ring against four rivals.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
